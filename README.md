@@ -1,5 +1,7 @@
 # Ransom-Sentinel
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25616574.svg)](https://doi.org/10.5281/zenodo.25616574)
+
 **Practise a ransomware attack before a real one.**
 
 Ransom-Sentinel is a free practice exercise for the managers of hospitals, schools, councils, charities and small firms in the UK. A made-up organisation is attacked on a Monday morning. Your team makes nine decisions against the clock, sees what each one leads to, and gets a debrief and an improvement plan.
