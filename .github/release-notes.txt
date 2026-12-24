@@ -1,0 +1,10 @@
+# Practise a ransomware attack before a real one
+Ransom-Sentinel is a practice exercise for the managers of hospitals, schools, councils, charities and small firms in the UK.
+- Run the exercise: a made-up organisation is attacked on a Monday morning. Nine decisions, 60 seconds each (the clock can be turned off).
+- Debrief and score: what each choice led to, why, and the recommended practice.
+- Improvement plan: the weakest decisions become actions, most urgent first.
+- Readiness check: ten statements about what is really in place today.
+- This is really happening: a red button on every screen with first-hour steps and UK contacts.
+- A narrated guided tour video and the "What is AI for cybersecurity?" explainer, both with captions.
+Three fixed rules can lower a result but never raise it: paying in secret, hiding a data breach, and missing the 72-hour reporting deadline.
+Research prototype. The story is invented, the points were set by the author from official guidance and have not yet been reviewed by an independent specialist, and the score is not an audit or legal advice. Answers stay in the browser.
