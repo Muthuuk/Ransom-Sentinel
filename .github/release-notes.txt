@@ -1,4 +1,5 @@
-# Practise a ransomware attack before a real one
+# First version with a Zenodo DOI
+This release is the same app as v0.1.0. It was published so that Zenodo could archive it and give it a DOI.
 Ransom-Sentinel is a practice exercise for the managers of hospitals, schools, councils, charities and small firms in the UK.
 - Run the exercise: a made-up organisation is attacked on a Monday morning. Nine decisions, 60 seconds each (the clock can be turned off).
 - Debrief and score: what each choice led to, why, and the recommended practice.

@@ -2,7 +2,7 @@
   "title": "Ransom-Sentinel: a practice ransomware exercise for managers (research prototype)",
   "description": "An open-source browser app that lets the management team of a hospital, school, council, charity or small firm practise a ransomware attack. A made-up organisation is attacked on a Monday morning; the team makes nine decisions against a clock, sees what each one leads to, and receives a debrief, a score and an improvement plan. Three fixed rules for serious mistakes (paying in secret, hiding a data breach, missing the 72-hour reporting deadline) can lower a result but never raise it. Also includes a ten-question readiness check, first-hour steps for a real attack with UK contacts, a guided tour video and an explainer video. All answers stay on the user's own device.",
   "upload_type": "software",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "creators": [{ "name": "Ramachandran, Muthu", "orcid": "0000-0002-5303-3100" }],
   "keywords": ["ransomware", "incident response", "tabletop exercise", "cyber resilience", "cybersecurity", "public sector", "V-EGRCSPbyD"],

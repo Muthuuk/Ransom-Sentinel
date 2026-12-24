@@ -1,7 +1,7 @@
 /* config.js - settings the app owner can change without touching the code. */
 window.APP_CONFIG = {
   appName: "Ransom-Sentinel",
-  version: "0.1.0",
+  version: "0.1.1",
   brand: "#1F2A44",
   // Seconds allowed for each decision when the clock is on.
   secondsPerDecision: 60,
